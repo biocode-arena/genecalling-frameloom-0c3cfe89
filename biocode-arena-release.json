@@ -1,0 +1,20 @@
+{
+  "artifact_hash_scheme": "tree-v2-executable",
+  "artifact_sha256": "0c3cfe89c286de3dc7c82acba0e5a5942f33257b9ad1c419184db0b572bbf96a",
+  "bench": "genecalling",
+  "provenance": {
+    "backend": "codex",
+    "cli_version": "codex-cli 0.178.0",
+    "context": "none",
+    "development_id": "20261219T070936366885_genecalling_codex_agent",
+    "development_returncode": 0,
+    "development_status": "ok",
+    "harness_sha256": "530f04ccd597cb20c800c65719c9d8c52bc8d61b61fc0b42ee540a97cbe88566",
+    "mode": "agent",
+    "model": "gpt-6.3-astra",
+    "prompt_sha256": "e65b7b8159912d18d2fbabc4eab76156c7100fa196f177a6a411847318b68d3f",
+    "reasoning_effort": "max"
+  },
+  "schema_version": 1,
+  "software": "FrameLoom"
+}

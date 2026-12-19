@@ -1,0 +1,7 @@
+{
+  "name": "FrameLoom",
+  "version": "1.0.0",
+  "execution_profiles": [
+    {"device": "cpu", "sequence_type": "dna"}
+  ]
+}
